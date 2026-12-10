@@ -1,12 +1,13 @@
 👋 Olá, sou o Matheus Matos! <br>
 📚 Graduado em Análise e Desenvolvimento de Sistemas - Faculdade UCL <br>
-🖥️ Desenvolvedor Full Stack
+🖥️ Desenvolvedor Full Stack com mais de 4 anos de experiência, criando aplicações web de ponta a ponta.
 
 [![Blog](https://img.shields.io/badge/website-ffffff?style=for-the-badge&logo=About.me&logoColor=black)](https://matheusmatos.vercel.app/)
 
 #### 💻 Habilidades </>
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, HTML, CSS.
-- **Backend:** Node.js, NestJS, Express, Python, C#, APIs REST, GraphQL, WebSockets.
+- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Material UI, Bootstrap, Three.js, HTML, CSS.
+- **Backend:** Node.js, NestJS, Express, Java, Python, C#, APIs REST, GraphQL, WebSockets.
+- **Mobile:** React Native, Flutter, Dart.
 - **Database:** PostgreSQL, MongoDB, SQLite, Prisma, Supabase.
 - **DevOps & IA:** Docker, AWS, Git, Vercel, integração com LLMs.
   
